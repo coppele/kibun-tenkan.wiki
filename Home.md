@@ -1,1 +1,1 @@
-Welcome to the the-kibuntencan-classes wiki!
+気分転換に技術的なことを書くかもしれないうぃきです(´･ω･`)
