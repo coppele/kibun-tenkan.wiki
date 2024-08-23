@@ -71,4 +71,5 @@ public boolean onCommand(CommandSender sender, Command command, String label, St
 ```
 
 `/... spawn`コマンドをプレイヤーが実行すると、虹色の`コッペパン信者にしか見えない文字`と書かれたTextDisplayが召喚されます(´･ω･\`)b
+
 `/... kill`コマンドをプレイヤーが実行すると、そのTextDisplayが削除されます(´･ω･\`)b
