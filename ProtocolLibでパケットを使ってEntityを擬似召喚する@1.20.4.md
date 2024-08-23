@@ -48,16 +48,27 @@ public PacketContainer createDeletePacket(int entityID) { // SPAWN_ENTITYで使�
 }
 
 @Override
-public void onCommand(CommandSender sender, Command command, String label, String[] args) {
+public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
+    if (args.length == 0) return true;
     if (sender instanceof Player player) {
-        var id = -player.getEntityId(); // 既存のEntityIdと被らなければ何でも可です。
-        var location = player.getEyeLocation(); // 頭の位置に召喚します。
-        ProtocolLibrary.getProtocolManager().sendServerPacket(player, createSpawnPacket(id, location));
-        ProtocolLibrary.getProtocolManager().sendServerPacket(player, createUpdatePacket(id));
-        ProtocolLibrary.getProtocolManager().sendServerPacket(player, createDeletePacket(id));
+        // 既存のEntityIdと被らなければ何でも可です。
+        // おそらくRandomでIDを生成して、どこかに値を保管しておいた方が良さげです。
+        var id = -player.getEntityId();
+        switch (args[0].toLowerCase()) {
+            case "spawn" -> {
+                var location = player.getEyeLocation(); // 頭の位置に召喚します。
+                ProtocolLibrary.getProtocolManager().sendServerPacket(player, createSpawnPacket(id, location));
+                ProtocolLibrary.getProtocolManager().sendServerPacket(player, createUpdatePacket(id));
+            }
+            case "kill" -> {
+                ProtocolLibrary.getProtocolManager().sendServerPacket(player, createDeletePacket(id));
+            }
+        }
         // パケットは使い回しができるので、複数のプレイヤーに送ることを考えて、作成と送信は別々に分けたほうが良きです。
     }
+    return true;
 }
 ```
 
-コマンドをプレイヤーが実行すると、虹色の`コッペパン信者にしか見えない文字`と書かれたTextDisplayが召喚されます(´･ω･\`)b
+`/... spawn`コマンドをプレイヤーが実行すると、虹色の`コッペパン信者にしか見えない文字`と書かれたTextDisplayが召喚されます(´･ω･\`)b
+`/... kill`コマンドをプレイヤーが実行すると、そのTextDisplayが削除されます(´･ω･\`)b
