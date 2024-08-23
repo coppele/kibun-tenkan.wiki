@@ -59,3 +59,5 @@ public void onCommand(CommandSender sender, Command command, String label, Strin
     }
 }
 ```
+
+コマンドをプレイヤーが実行すると、虹色の`コッペパン信者にしか見えない文字`と書かれたTextDisplayが召喚されます(´･ω･\`)b
