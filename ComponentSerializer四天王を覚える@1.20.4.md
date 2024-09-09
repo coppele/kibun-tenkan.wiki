@@ -32,7 +32,7 @@ var text = serializer.serialize(component);
 > [!NOTE]
 > 
 > 装飾コードについてはこちらに書かれています\
-> https://ja.minecraft.wiki/w/装飾コード
+> [装飾コード - Minecraft Wiki](https://ja.minecraft.wiki/w/装飾コード)
 
 ```java
 var section = LegacyComponentSerializer.legacySection();
@@ -56,7 +56,7 @@ var text = omega.serialize(component);
 > [!NOTE]
 > 
 > Raw Jsonについてはこちらに書かれています\
-> https://ja.minecraft.wiki/w/Raw_JSONテキストフォーマット
+> [Raw JSONテキストフォーマット - Minecraft Wiki](https://ja.minecraft.wiki/w/Raw_JSONテキストフォーマット)
 
 ```java
 var gson = GsonComponentSerializer.gson();
@@ -81,10 +81,10 @@ var text = legacy.serialize(component);
 > [!NOTE]
 >
 > MiniMessageについてはこちらに書かれています\
-> https://docs.advntr.dev/minimessage/format.html
+> [Format - Adventure Documentation (v4.17.0)](https://docs.advntr.dev/minimessage/format.html)
 > 
 > 試しに使えるサイトもあります\
-> https://webui.advntr.dev/
+> [MiniMessageViewer](https://webui.advntr.dev/)
 
 ```java
 var gson = MiniMessage.miniMessage();
