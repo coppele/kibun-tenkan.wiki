@@ -21,6 +21,7 @@ var text = serializer.serialize(component);
 // -> §6伝説のコッペパン
 ```
 
+
 ### LegacyComponentSerializer
 
 `§`を用いた装飾コードを使ったStringをComponentにします。
@@ -47,6 +48,7 @@ var text = omega.serialize(component);
 
 ~~useTerriblyStupidHexFormatを見てみると怒りのちゃぶ台返しがあります。~~
 
+
 ### GsonComponentSerializer
 
 `Gson`を使ってStringをComponentにします。
@@ -72,6 +74,7 @@ var text = legacy.serialize(component);
 
 なのでホバーテキストなどが出来ないらしいです。
 
+
 ### MiniMessage
 
 `MiniMessage`を使ってStringをComponentにします。
@@ -93,6 +96,7 @@ var component = gson.deserialize("<gold>伝説のコッペパン <selector:@s>�
 
 sender.sendMessage(component); // -> (橙色)伝説のコッペパン coppele入り
 ```
+
 
 ## 使い道
 
@@ -118,8 +122,21 @@ item.editMeta(meta -> {
     meta.lore(sequenceOf("§7消費期限は6年前", "§7賞味期限は10年前").map(Component::text).toList())
     */
 });
-
 ```
+
+
+## MiniMessageとtranslatableの相性
+
+ItemStackでは`displayName`や`lore`で説明をつけようが翻訳されず、翻訳キーがそのまま名前になります。
+
+そのため、`GlobalTranslator.transtator().translate(TranslatableComponent, Locale)`で翻訳する必要があります。
+
+`Component.translatable(key)`と`player.locale()`を代入すればいいのですが、
+
+MiniMessageでは`<lang:key>`としてもTextComponentになるので代入できません。
+
+`sender.sendMessage`では正常に翻訳されていることから、どこかにいい感じの処理があると思われるのですが…わからず＿(　\_\´ω`)\_ﾍﾟｼｮ
+
 
 ## 参考
 
