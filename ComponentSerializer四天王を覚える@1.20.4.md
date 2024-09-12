@@ -125,19 +125,6 @@ item.editMeta(meta -> {
 ```
 
 
-## MiniMessageとtranslatableの相性
-
-ItemStackでは`displayName`や`lore`で説明をつけようが翻訳されず、翻訳キーがそのまま名前になります。
-
-そのため、`GlobalTranslator.transtator().translate(TranslatableComponent, Locale)`で翻訳する必要があります。
-
-`Component.translatable(key)`と`player.locale()`を代入すればいいのですが、
-
-MiniMessageでは`<lang:key>`としてもTextComponentになるので代入できません。
-
-`sender.sendMessage`では正常に翻訳されていることから、どこかにいい感じの処理があると思われるのですが…わからず＿(　\_´ω\`)\_ﾍﾟｼｮ
-
-
 ## 参考
 
 [Text Serializers - Adventure Documentation (v4.17.0)](https://docs.advntr.dev/serializer/index.html)
