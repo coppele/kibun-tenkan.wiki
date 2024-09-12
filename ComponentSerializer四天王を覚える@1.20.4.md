@@ -2,7 +2,7 @@ ComponentSerializerはStringをComponentにしたり、ComponentをStringにす�
 
 > [!WARNING]
 > 
-> `Component.text(String)`そのものではないです(´･ω･`)
+> `Component.text(String)`そのものではないです(´･ω･\`)
 
 ***
 
@@ -135,7 +135,7 @@ ItemStackでは`displayName`や`lore`で説明をつけようが翻訳されず�
 
 MiniMessageでは`<lang:key>`としてもTextComponentになるので代入できません。
 
-`sender.sendMessage`では正常に翻訳されていることから、どこかにいい感じの処理があると思われるのですが…わからず＿(　\_\´ω`)\_ﾍﾟｼｮ
+`sender.sendMessage`では正常に翻訳されていることから、どこかにいい感じの処理があると思われるのですが…わからず＿(　\_´ω\`)\_ﾍﾟｼｮ
 
 
 ## 参考
