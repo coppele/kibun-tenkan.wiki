@@ -2,28 +2,31 @@
 
 一回目の`SPAWN_ENTITY`は必須のデータを、二回目の`ENTITY_METADATA`では任意のデータを入れる感覚です。
 
-例えば、エンティティ固有のNBT(羊の毛の色など)は`ENTITY_METADATA`に入れて送ります。
+例えば、特定のエンティティにしかないNBT(額縁のRotationなど)は`ENTITY_METADATA`に入れて送ります。
 
 削除する場合は`ENTITY_DESTROY`が使えます。
 
 > [!NOTE]
-> Metadataで送れるデータについては[こちら](https://wiki.vg/Entity_metadata#Entity_Metadata_Format)に纏まっています。
+> 
+> Metadataで送れるデータについてはこちらに纏まっています。\
+> [Entity metadata - wiki.vg](https://wiki.vg/Entity_metadata#Entity_Metadata_Format)
 >
-> [SPAWN_ENTITY](https://wiki.vg/Protocol#Spawn_Entity)と[ENTITY_METADATA](https://wiki.vg/Protocol#Set_Entity_Metadata)も同サイトが纏ってます。
->
-> `ENTITY_DESTROY`に関する内容は無かったです。
+> [SPAWN_ENTITY]と[ENTITY_METADATA]も同サイトが纏ってます。\
+> `ENTITY_DESTROY`に関する内容は無かったので、おそらくは処理がどこかで挟まっているのかと思われます(´･ω･\`)
 
 ```Main.java
 public PacketContainer createSpawnPacket(int entityID, Location location) {
     var packet = ProtocolLibrary.getProtocolManager().createPacket(PacketType.Play.Server.SPAWN_ENTITY);
     packet.getIntegers().write(0, entityID);
     packet.getUUIDs().write(0, UUID.randomUUID());
-    packet.getEntityTypeModifier().write(0, EntityType.TEXT_DISPLAY); // EntityTypeを変えれば他のEntityも召喚できます
+    // EntityTypeを変えれば他のEntityも召喚できます
+    packet.getEntityTypeModifier().write(0, EntityType.TEXT_DISPLAY);
     packet.getDoubles().write(0, location.x()).write(1, location.y()).write(2, location.z());
 
     return packet;
 }
-public PacketContainer createUpdatePacket(int entityID) { // SPAWN_ENTITYで使ったentityIDと同じじゃないとアップデートができないみたいです
+// SPAWN_ENTITYで使ったentityIDと同じじゃないとアップデートができないみたいです
+public PacketContainer createUpdatePacket(int entityID) {
     var packet = ProtocolLibrary.getProtocolManager().createPacket(PacketType.Play.Server.ENTITY_METADATA);
     packet.getIntegers().write(0, id);
     // createPacketの場合、既にwriteDefaults()されているので、listができています
@@ -31,16 +34,20 @@ public PacketContainer createUpdatePacket(int entityID) { // SPAWN_ENTITYで使�
     packet.getDataValueCollectionModifier().modify(0, list -> {
         // 文字をMiniMessage経由でComponentにしてからGsonでJsonにしてWrappedChatComponentに渡しています
         var text = WrappedChatComponent.fromJson(GsonComponentSerializer.gson().serialize(MiniMessage.miniMessage().deserialize("<rainbow>コッペパン信者にしか見えない文字")));
-        list.add(WrappedDataValue.fromWrappedValue(23, WrappedDataWatcher.Registry.getChatComponentSerializer(), text)); // 文字を指定しています
-        list.add(WrappedDataValue.fromWrappedValue(25, WrappedDataWatcher.Registry.get(Integer.class), 0)); // 背景を透明にしています
+
+        // 23番は文字、25番は背景の色を指定しています。タバコみたいですね(
+        list.add(WrappedDataValue.fromWrappedValue(23, WrappedDataWatcher.Registry.getChatComponentSerializer(), text));
+        list.add(WrappedDataValue.fromWrappedValue(25, WrappedDataWatcher.Registry.get(Integer.class), 0));
         return list;
     });
     return packet;
 }
 
-public PacketContainer createDeletePacket(int entityID) { // SPAWN_ENTITYで使ったentityIDと同じじゃないと(ry
+// SPAWN_ENTITYで使ったentityIDと同じじゃないと(後略
+public PacketContainer createDeletePacket(int entityID) {
     var packet = ProtocolLibrary.getProtocolManager().createPacket(PacketType.Play.Server.ENTITY_DESTROY);
-    packet.getIntLists().modify(0, list -> { // おそらく削除する対象は複数体同時に指定できます。
+    packet.getIntLists().modify(0, list -> {
+        // おそらく削除する対象は複数体同時に指定できます。
         list.add(id);
         return list;
     });
@@ -54,9 +61,11 @@ public boolean onCommand(CommandSender sender, Command command, String label, St
         // 既存のEntityIdと被らなければ何でも可です。
         // おそらくRandomでIDを生成して、どこかに値を保管しておいた方が良さげです。
         var id = -player.getEntityId();
+
         switch (args[0].toLowerCase()) {
             case "spawn" -> {
-                var location = player.getEyeLocation(); // 頭の位置に召喚します。
+                // 頭の位置に召喚します。
+                var location = player.getEyeLocation();
                 ProtocolLibrary.getProtocolManager().sendServerPacket(player, createSpawnPacket(id, location));
                 ProtocolLibrary.getProtocolManager().sendServerPacket(player, createUpdatePacket(id));
             }
@@ -64,7 +73,7 @@ public boolean onCommand(CommandSender sender, Command command, String label, St
                 ProtocolLibrary.getProtocolManager().sendServerPacket(player, createDeletePacket(id));
             }
         }
-        // パケットは使い回しができるので、複数のプレイヤーに送ることを考えて、作成と送信は別々に分けたほうが良きです。
+        // めも: パケットは複数のプレイヤー同士で使い回しができます。
     }
     return true;
 }
@@ -75,3 +84,6 @@ public boolean onCommand(CommandSender sender, Command command, String label, St
 `/... kill`コマンドをプレイヤーが実行すると、そのTextDisplayが削除されます(´･ω･\`)b
 
 ちなみに、`/... spawn`で召喚した後にもう一度召喚すると、同じEntityIDなので同時にいることはできず、新しい座標の方に移動します。
+
+[SPAWN_ENTITY]: https://wiki.vg/Protocol#Spawn_Entity
+[ENTITY_METADATA]: https://wiki.vg/Protocol#Set_Entity_Metadata
