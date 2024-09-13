@@ -12,7 +12,7 @@
 > [Entity metadata - wiki.vg](https://wiki.vg/Entity_metadata#Entity_Metadata_Format)
 >
 > [SPAWN_ENTITY]と[ENTITY_METADATA]も同サイトが纏ってます。\
-> `ENTITY_DESTROY`に関する内容は無かったので、おそらくは処理がどこかで挟まっているのかと思われます(´･ω･\`)
+> `ENTITY_DESTROY`に関する内容は無かったので、おそらくはProtocolLib専用のものかと思われます(´･ω･\`)
 
 ```Main.java
 public PacketContainer createSpawnPacket(int entityID, Location location) {
