@@ -1,8 +1,8 @@
 ## 書いたものです
-- [ComponentSerializer]
-- [NMS入門?]
-- [ProtocolLibでEntityを召喚]
-- [脱ハードコーディング]
+- [ComponentSerializer四天王を覚える]
+- [NMSを使いたいのです]
+- [ProtocolLibでパケットを使ってEntityを擬似召喚する]
+- [ハードコーディングを追い出してみる]
 
 ## いい感じのサイトです
 - [Spigot Event List]
@@ -19,10 +19,10 @@
 - [リソースパックの作り方]
 
 
-[ComponentSerializer]: https://github.com/coppele/kibun-tenkan/wiki/ComponentSerializer四天王を覚える@1.20.4
-[NMS入門?]: https://github.com/coppele/kibun-tenkan/wiki/NMSを使いたいのです@1.20.4
-[ProtocolLibでEntityを召喚]: https://github.com/coppele/kibun-tenkan/wiki/ProtocolLibでパケットを使ってEntityを擬似召喚する@1.20.4
-[脱ハードコーディング]: https://github.com/coppele/kibun-tenkan/wiki/ハードコーディングを追い出してみる@1.20.4
+[ComponentSerializer四天王を覚える]: https://github.com/coppele/kibun-tenkan/wiki/ComponentSerializer四天王を覚える@1.20.4
+[NMSを使いたいのです]: https://github.com/coppele/kibun-tenkan/wiki/NMSを使いたいのです@1.20.4
+[ProtocolLibでパケットを使ってEntityを擬似召喚する]: https://github.com/coppele/kibun-tenkan/wiki/ProtocolLibでパケットを使ってEntityを擬似召喚する@1.20.4
+[ハードコーディングを追い出してみる]: https://github.com/coppele/kibun-tenkan/wiki/ハードコーディングを追い出してみる@1.20.4
 
 [Spigot Event List]: https://spigot-event-list.s7a.dev/
 [Paper]: https://docs.papermc.io/paper/1.20
