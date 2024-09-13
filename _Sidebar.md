@@ -2,7 +2,7 @@
 - [ComponentSerializer四天王を覚える]
 - [NMSを使いたいのです]
 - [ProtocolLibでパケットを使ってEntityを擬似召喚する]
-- [ハードコーディングを追い出してみる]
+- [翻訳を使ってハードコーディングを追い出す]
 
 ## いい感じのサイトです
 - [Spigot Event List]
@@ -22,7 +22,7 @@
 [ComponentSerializer四天王を覚える]: https://github.com/coppele/kibun-tenkan/wiki/ComponentSerializer四天王を覚える@1.20.4
 [NMSを使いたいのです]: https://github.com/coppele/kibun-tenkan/wiki/NMSを使いたいのです@1.20.4
 [ProtocolLibでパケットを使ってEntityを擬似召喚する]: https://github.com/coppele/kibun-tenkan/wiki/ProtocolLibでパケットを使ってEntityを擬似召喚する@1.20.4
-[ハードコーディングを追い出してみる]: https://github.com/coppele/kibun-tenkan/wiki/ハードコーディングを追い出してみる@1.20.4
+[翻訳を使ってハードコーディングを追い出す]: https://github.com/coppele/kibun-tenkan/wiki/ハードコーディングを追い出してみる@1.20.4
 
 [Spigot Event List]: https://spigot-event-list.s7a.dev/
 [Paper]: https://docs.papermc.io/paper/1.20
