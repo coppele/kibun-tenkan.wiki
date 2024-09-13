@@ -1,7 +1,7 @@
 ## 書いたものです
 - [ComponentSerializer]
-- [NMS]
-- [ProtocolLibでEntity召喚]
+- [NMS入門?]
+- [ProtocolLibでEntityを召喚]
 - [脱ハードコーディング]
 
 ## いい感じのサイトです
@@ -20,8 +20,8 @@
 
 
 [ComponentSerializer]: https://github.com/coppele/kibun-tenkan/wiki/ComponentSerializer四天王を覚える@1.20.4
-[NMS]: https://github.com/coppele/kibun-tenkan/wiki/NMSを使いたいのです@1.20.4
-[ProtocolLibでEntity召喚]: https://github.com/coppele/kibun-tenkan/wiki/ProtocolLibでパケットを使ってEntityを擬似召喚する@1.20.4
+[NMS入門?]: https://github.com/coppele/kibun-tenkan/wiki/NMSを使いたいのです@1.20.4
+[ProtocolLibでEntityを召喚]: https://github.com/coppele/kibun-tenkan/wiki/ProtocolLibでパケットを使ってEntityを擬似召喚する@1.20.4
 [脱ハードコーディング]: https://github.com/coppele/kibun-tenkan/wiki/ハードコーディングを追い出してみる@1.20.4
 
 [Spigot Event List]: https://spigot-event-list.s7a.dev/
