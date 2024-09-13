@@ -1,8 +1,10 @@
-ComponentSerializerはStringをComponentにしたり、ComponentをStringにするためのものです。
+ComponentSerializerはStringを装飾コード(`§`)付き文字列やRaw Jsonとして読み取りComponentにしたり、
+
+逆にComponentをいい感じにStringにしたりします(´･ω･\`)b
 
 > [!WARNING]
 > 
-> `Component.text(String)`そのものではないです(´･ω･\`)
+> `Component.text(String)`などはSerializerとはちょっと違います(´･ω･\`)
 
 ***
 
@@ -114,13 +116,16 @@ sender.sendRichMessage("<gold>伝説のコッペパンブレード");
 
 var item = new ItemStack(Material.BREAD);
 item.editMeta(meta -> {
-    // meta.setDisplayName("§6伝説のコッペパンブレード"); こちらは非推奨ですが、内部的にはPlainComponentSerializerが使用されています。(たしか...)
-    meta.displayName(component); // 代わりにこちらを使います。
+    // こちらは非推奨ですが、内部的にはPlainComponentSerializerが使用されています。(たしか...)
+    // meta.setDisplayName("§6伝説のコッペパンブレード");
+
+    meta.displayName(Component.text("伝説のコッペパンブレード", NamedTextColor.GOLD));
+
     // loreはめんどくさいことになっているので、Streamで頑張るしかないです。
-    meta.lore(Stream.of("§7消費期限は6年前", "§7賞味期限は10年前").map<Component>(Component::text).toList());
-    /* kotlinならsequenceです
-    meta.lore(sequenceOf("§7消費期限は6年前", "§7賞味期限は10年前").map(Component::text).toList())
-    */
+    meta.lore(Stream.of("<gray>消費期限は6年前", "<gray>賞味期限は10年前").map(MiniMessage.miniMessage()::deserialize).toList());
+
+    // kotlinならsequenceです
+    // meta.lore(sequenceOf("<gray>消費期限は6年前", "<gray>賞味期限は10年前").map(MiniMessage.miniMessage()::deserialize).toList())
 });
 ```
 
