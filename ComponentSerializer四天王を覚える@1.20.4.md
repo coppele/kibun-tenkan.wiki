@@ -26,7 +26,7 @@ var text = serializer.serialize(component);
 
 ### LegacyComponentSerializer
 
-`§`を用いた装飾コードを使ったStringをComponentにします。
+`§`などの装飾コードを使ったStringをComponentにします。
 
 `LegacyComponentSerializer.legacy(char)`で任意の文字も使えます。
 
