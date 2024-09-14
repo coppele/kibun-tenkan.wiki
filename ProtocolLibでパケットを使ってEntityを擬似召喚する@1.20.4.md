@@ -1,8 +1,6 @@
 エンティティを召喚するには、二回パケットを送る必要があります。
 
-一回目の`SPAWN_ENTITY`は必須のデータを、二回目の`ENTITY_METADATA`では任意のデータを入れる感覚です。
-
-例えば、特定のエンティティにしかないNBT(額縁のRotationなど)は`ENTITY_METADATA`に入れて送ります。
+UUIDなど必須なものを`SPAWN_ENTITY`に、額縁のRotationなど任意なものを`ENTITY_METADATA`に入れて送ります。
 
 削除する場合は`ENTITY_DESTROY`が使えます。
 
@@ -10,8 +8,11 @@
 > 
 > Metadataで送れるデータについてはこちらに纏まっています。\
 > [Entity metadata - wiki.vg](https://wiki.vg/Entity_metadata#Entity_Metadata_Format)
->
-> [SPAWN_ENTITY]と[ENTITY_METADATA]も同サイトが纏ってます。\
+> 
+> `SPAWN_ENTITY`と`ENTITY_METADATA`についても同サイトに纏まってます。\
+> [Protocol - wiki.vg](https://wiki.vg/Protocol#Spawn_Entity) (`SPAWN_ENTITY`)\
+> [Protocol - wiki.vg](https://wiki.vg/Protocol#Set_Entity_Metadata) (`ENTITY_METADATA`)
+> 
 > `ENTITY_DESTROY`に関する内容は無かったので、おそらくはProtocolLib専用のものかと思われます(´･ω･\`)
 
 ```Main.java
@@ -79,11 +80,10 @@ public boolean onCommand(CommandSender sender, Command command, String label, St
 }
 ```
 
-`/... spawn`コマンドをプレイヤーが実行すると、虹色の`コッペパン信者にしか見えない文字`と書かれたTextDisplayが召喚されます(´･ω･\`)b
+`/... spawn`コマンドをプレイヤーが実行すると、
+$\color{#f00}{\text{コッ}}\color{#f44}{\text{ペパ}}\color{#ff0}{\text{ン信}}\color{#4f4}{\text{者に}}\color{#0ff}{\text{しか}}\color{#44f}{\text{見え}}\color{#f0f}{\text{ない}}\color{#f00}{\text{文字}}$
+と書かれたTextDisplayが召喚されます(´･ω･\`)b
 
 `/... kill`コマンドをプレイヤーが実行すると、そのTextDisplayが削除されます(´･ω･\`)b
 
 ちなみに、`/... spawn`で召喚した後にもう一度召喚すると、同じEntityIDなので同時にいることはできず、新しい座標の方に移動します。
-
-[SPAWN_ENTITY]: https://wiki.vg/Protocol#Spawn_Entity
-[ENTITY_METADATA]: https://wiki.vg/Protocol#Set_Entity_Metadata
