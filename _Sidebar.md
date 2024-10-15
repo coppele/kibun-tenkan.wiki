@@ -1,5 +1,5 @@
 ## 書いたものです
-- 1.20.4
+- **1.20.4**
   - [ComponentSerializer四天王を覚える]
   - [NMSを使いたいのです]
   - [ProtocolLibでパケットを使ってEntityを擬似召喚する]
