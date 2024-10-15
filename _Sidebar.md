@@ -1,8 +1,9 @@
 ## 書いたものです
-- [ComponentSerializer四天王を覚える]
-- [NMSを使いたいのです]
-- [ProtocolLibでパケットを使ってEntityを擬似召喚する]
-- [翻訳を使ってハードコーディングを追い出す]
+- 1.20.4
+  - [ComponentSerializer四天王を覚える]
+  - [NMSを使いたいのです]
+  - [ProtocolLibでパケットを使ってEntityを擬似召喚する]
+  - [翻訳を使ってハードコーディングを追い出す]
 
 ## いい感じのサイトです
 - [Spigot Event List]
