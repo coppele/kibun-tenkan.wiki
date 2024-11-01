@@ -4,7 +4,7 @@
   - [NMSを使いたいのです]
   - [ProtocolLibでパケットを使ってEntityを擬似召喚する]
   - [翻訳を使ってハードコーディングを追い出す]
-  - [Brigadierを使いたい]
+  - [BrigadierでTab補完をオシャレに]
 
 ## いい感じのサイトです
 - [Spigot Event List]
@@ -22,7 +22,7 @@
 [NMSを使いたいのです]: https://github.com/coppele/kibun-tenkan/wiki/NMSを使いたいのです@1.20.4
 [ProtocolLibでパケットを使ってEntityを擬似召喚する]: https://github.com/coppele/kibun-tenkan/wiki/ProtocolLibでパケットを使ってEntityを擬似召喚する@1.20.4
 [翻訳を使ってハードコーディングを追い出す]: https://github.com/coppele/kibun-tenkan/wiki/翻訳を使ってハードコーディングを追い出す@1.20.4
-[Brigadierを使いたい]: https://github.com/coppele/kibun-tenkan/wiki/Brigadierを使いたい@1.20.4
+[BrigadierでTab補完をオシャレに]: https://github.com/coppele/kibun-tenkan/wiki/BrigadierでTab補完をオシャレに@1.20.4
 
 [Spigot Event List]: https://spigot-event-list.s7a.dev/
 [Paper]: https://docs.papermc.io/paper/1.20
