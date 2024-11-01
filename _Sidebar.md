@@ -13,9 +13,6 @@
 - [Kyori Adventure]
   - [MiniMessage]
 - [Protocol]
-
-
-## とりあえず置いておきます
 - [MagicのWiki]
 - [リソースパックの作り方]
 
