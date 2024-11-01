@@ -5,11 +5,11 @@
 
 これはMinecraft内でコマンドの実行、Tab補完をするために使うものです。
 
-`CommandMap`や`CommandExecuter`(`PluginCommand`)がありますが、これはBrigadierが出る前のからあるBukkitによって作られたもので、今はもう全部Brigadierで動いているみたいです。
+`CommandMap`や`CommandExecuter`(`PluginCommand`)がありますが、これはBrigadierよりも昔にBukkitによって作られたものなので、今はもう内部では全部Brigadierで動いているみたいです。
 
-乗り換えるメリットはTab補完に色が使えるだけなので、単純な開発であれば使わなくてもいいと思います。
+具体的なメリットはTab補完に色が使えるだけなので、正直単純な開発であれば使わなくてもいいと思います(´･ω･\`)
 
-ですが、開発している最中ではあるものの、PaperではBrigadierが使えます。
+とはいえ、開発中ではありますがPaperではBrigadierが使えます。
 
 なのでいい感じに使ってみたいと思います。
 
@@ -28,8 +28,7 @@ dependencies {
 }
 ```
 
-次に、CommandNodeをあーだこーだして作成し、`CommandRegisterEvent`で追加します。
-
+次に、CommandNodeをあーだこーだして作成(方法は後述します)し、`CommandRegisterEvent`で追加します。
 
 ```java
     @EventHandler
@@ -38,13 +37,13 @@ dependencies {
     }
 ```
 
-これで使えるようになっていますヽ(´･ω･`)ﾉ
+これで使えるようになっていますヽ(´･ω･\`)ﾉ
 
 
 ## あーだこーだを教えろ
 APIとして公開されるだけあって割と複雑です。
 
-基本的に、メソッドチェーンで繋げながら作っていきます(`Stream`みたいな、返り値が同じクラスなやつらのことです)。
+基本的に、メソッドチェーンで繋げながら作っていきます(`Stream`みたいな感じです)。
 
 ```java
     @Override // こんなことがしたい場合は
