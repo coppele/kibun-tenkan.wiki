@@ -3,7 +3,7 @@
   - [ComponentSerializer四天王を覚える](https://github.com/coppele/kibun-tenkan/wiki/ComponentSerializer@1.20.4)
   - [NMSに挑戦する](https://github.com/coppele/kibun-tenkan/wiki/NMS@1.20.4)
   - [ProtocolLibでパケットを使ってEntityを擬似召喚する](https://github.com/coppele/kibun-tenkan/wiki/PacketSpawn@1.20.4)
-  - [翻訳を使ってハードコーディングを追い出す](https://github.com/coppele/kibun-tenkan/wiki/i18n@1.20.4)
+  - [i18nを使ってハードコーディングを追い出す](https://github.com/coppele/kibun-tenkan/wiki/i18n@1.20.4)
   - [BrigadierでTab補完をオシャレに](https://github.com/coppele/kibun-tenkan/wiki/Brigadier@1.20.4)
 
 ## いい感じのサイトです
