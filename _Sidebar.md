@@ -14,7 +14,7 @@
 - [Kyori Adventure]
   - [MiniMessage]
 - [Protocol]
-- [MagicのWiki]
+- [Magic Wiki]
 - [リソースパックの作り方]
 
 
