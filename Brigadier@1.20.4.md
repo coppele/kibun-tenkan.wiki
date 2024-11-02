@@ -92,7 +92,7 @@ Consoleでの話ですが、Tab補完は正常なのに実行しても`Unknown c
 ## やっぱりNMSを使ってぱわーで解決
 直接登録したい場合は、NMSでアクセスするしかありません。
 
-[NMSを使いたいのです](https://github.com/coppele/kibun-tenkan/wiki/NMSを使いたいのです@1.20.4)
+[NMSに挑戦する](https://github.com/coppele/kibun-tenkan/wiki/NMS@1.20.4)
 も参考にしつつ、`CommandRegisterEvent`で追加していた部分をこのように変更します。
 
 ```diff
