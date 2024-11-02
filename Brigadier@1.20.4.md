@@ -111,7 +111,7 @@ Consoleでの話ですが、Tab補完は正常なのに実行しても`Unknown c
                       return 1;
                   }).suggests((context, builder) -> builder.suggest("hokan", () -> "tu-rutippu").buildFuture())
               );
-+         MinecraftServer.getServer().commands.dispatcher.register(command)
++         MinecraftServer.getServer().getCommands().getDispatcher().register(command)
       }
 ```
 
