@@ -1,3 +1,5 @@
+# ComponentSerializer四天王を覚える@1.20.4
+
 ComponentSerializerはStringを装飾コード(`§`)付き文字列やRaw Jsonとして読み取りComponentにしたり、
 
 逆にComponentをいい感じにStringにしたりします(´･ω･\`)b
