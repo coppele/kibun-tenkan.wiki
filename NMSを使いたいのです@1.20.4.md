@@ -50,8 +50,8 @@ PaperMCの`paperweight`をgradleに追加することでNMSが利用できるよ
 
 
 ## Kotlinと相性がわるそう
-追加でKotlinにした後に`build`タスクを実行しても、`build/libs`には
-`${name}-${version}.jar`、`${name}-${version}-dev.jar`、`${name}-${version}-dev-all.jar`の3つのみが出力され、一番欲しい`${name}-${version}-all.jar`が手に入りません。
+Kotlinを追加した後に`build`タスクを実行しても、`build/libs`には
+`なんとか.jar`、`なんとか-dev.jar`、`なんとか-dev-all.jar`の3つのみが出力され、一番欲しい`なんとか-all.jar`が手に入りません。
 
 どうにかする方法を募集中です(´･ω･\`)
 
