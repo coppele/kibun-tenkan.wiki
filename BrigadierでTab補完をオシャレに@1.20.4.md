@@ -78,9 +78,39 @@ APIとして公開されるだけあって割と複雑です。
 ```
 Stringだけだと`onCommand`の方が短いですが、より沢山引数を取ったり型が複雑になっていくとBrigadierの方が短くなると思います…おそらく…。
 
+
 ## Consoleから実行できない
 Consoleでの話ですが、Tab補完は正常なのに実行しても`Unknown command. Type "/help" for help.`と返ってきてしまいます。
 
 おそらくConsoleから実行した場合はCommandMapを直接dispatchしている可能性が高めです。
 
 なぜかはよくわからないので調べているところです…
+
+
+## やはりNMSを触るしかない
+直接登録したい場合は、NMSでアクセスするしかありません。
+
+[NMSを使いたいのです](https://github.com/coppele/kibun-tenkan/wiki/NMSを使いたいのです@1.20.4)
+も参考にしつつ、`CommandRegisterEvent`で追加していた部分をこのように変更します。
+
+```diff
+-     @EventHanlder
+-     public void onRegister(CommandRegisterEvent<BukkitBrigadierCommandSource> event) {
++     @Override
++     public void onEnable() {
+          var command = LiteralArgumentBuilder.literal<BukkitBrigadierCommandSource>(...)
+              .requires(source -> source.getBukkitSender().hasPermission("pa-misshonn"))
+              .executes(context -> {
+                  context.getSource().getBukkitSender().sendMessage("messe-zi");
+                  return 1;
+              }).then(RequiredArgumentBuilder.argument<BukkitBrigadierCommandSource, String>("ne-mu", StringArgumentType.word())
+                  .executes(context -> {
+                      context.getSource().getBukkitSender().sendMessage(StringArgumentType.getString(context, "ne-mu"));
+                      return 1;
+                  }).suggests((context, builder) -> builder.suggest("hokan", () -> "tu-rutippu").buildFuture())
+              );
++         MinecraftServer.getServer().commands.dispatcher.register(command)
+      }
+```
+
+これで直接追加できるようになった…と思います。
