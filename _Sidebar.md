@@ -32,5 +32,5 @@
 [MiniMessage]: https://docs.advntr.dev/minimessage/format.html
 [Protocol]: https://wiki.vg/Protocol
 
-[MagicのWiki]: https://github.com/tororo1066/Magic-Wiki/wiki
+[Magic Wiki]: https://github.com/tororo1066/Magic-Wiki/wiki
 [リソースパックの作り方]: https://man10.red/wiki/?id=texture
