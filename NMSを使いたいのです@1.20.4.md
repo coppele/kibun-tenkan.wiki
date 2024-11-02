@@ -20,26 +20,45 @@ ForgeなどでMOD開発をすると分かりやすいですが、Minecraftはバ
 
 
 ## 使えるようにするまで
-PaperMCのpaperweightを使ってNMSを利用できるようにします。
+PaperMCの`paperweight`をgradleに追加することでNMSが利用できるようになります。
 
-```build.gradle
-plugins {
-    id "io.papermc.paperweight.userdev" version "1.7.2"
-}
+```diff
+  plugins {
++    id "io.papermc.paperweight.userdev" version "1.7.4"
+  }
 
-dependencies {
-    // paper-apiも同梱されているので依存関係を宣言しなくてもよきです。
-    paperweight.paperDevBundle("1.20.4-R0.1-SNAPSHOT")
-}
+  dependencies {
+-     implementation 'io.papermc.paper:paper-api:1.20.4-R0.1-SNAPSHOT'
++     paperweight.paperDevBundle("1.20.4-R0.1-SNAPSHOT")
+  }
 
-assemble.dependsOn reobfJar
++ assemble.dependsOn reobfJar
 ```
 
 あとは再ロードすれば使えます。
 
-`paperweight.paperDevBundle`が灰色ですがなぜか動きます。なぜなのですかね…?(´･ω･\`)
+`io.papermc.paperweight.userdev`の最新バージョンは
+[こちら](https://plugins.gradle.org/plugin/io.papermc.paperweight.userdev)
+で確認できます。
+
+`paperweight.paperDevBundle`で依存関係を追加します、灰色ですがなぜか動きます。なぜなのですかね…?(´･ω･\`)
+
+`assemble.dependsOn reobfJar`で再難読化します。`-dev`がつかないjarファイルが生成されるようになります。
+
+> [!NOTE]
+> `ShadowJar`が導入されている場合、`reobfJar`を実行したときに内部で勝手に実行されるらしいです。
+
+
+## Kotlinと相性がわるそう
+追加でKotlinにした後に`build`タスクを実行しても、`build/libs`には
+`${name}-${version}.jar`、`${name}-${version}-dev.jar`、`${name}-${version}-dev-all.jar`の3つのみが出力され、一番欲しい`${name}-${version}-all.jar`が手に入りません。
+
+どうにかする方法を募集中です(´･ω･\`)
+
 
 ## 参考
 [paperweight-userdev | PaperMC Docs](https://docs.papermc.io/paper/dev/userdev)
+
+[GitHub - PaperMC/paperweight-test-plugin: test plugin for paperweight-userdev](https://github.com/PaperMC/paperweight-test-plugin?tab=readme-ov-file)
 
 [Visual Studio CodeでSpigotのnms依存なプラグイン開発を行うには - 名有りさんの日記](https://naari.hatenablog.com/entry/2022/03/22/004725)
