@@ -1,3 +1,5 @@
+# ProtocolLibでパケットを使ってEntityを擬似召喚する
+
 エンティティを召喚するには、二回パケットを送る必要があります。
 
 UUIDなど必須なものを`SPAWN_ENTITY`に、額縁のRotationなど任意なものを`ENTITY_METADATA`に入れて送ります。
