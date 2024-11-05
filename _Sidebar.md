@@ -8,6 +8,7 @@
 
 ## いい感じのサイトです
 - [Spigot Event List](https://spigot-event-list.s7a.dev/)
+- [Mojang Mapping](https://mappings.dev/)
 - [Paper](https://docs.papermc.io/paper/1.20)
   - [PDC(NBT)](https://docs.papermc.io/paper/1.20/dev/pdc)
   - [翻訳(i18n)](https://docs.papermc.io/paper/1.20/dev/component-api/i18n)
