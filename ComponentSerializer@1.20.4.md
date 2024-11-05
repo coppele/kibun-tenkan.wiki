@@ -8,7 +8,7 @@ ComponentSerializerはStringを装飾コード(`§`)付き文字列やRaw Json�
 > 
 > `Component`はそれぞれのComponentSerializerで共通化するためStringのラッパー的なあれだと思えば良きです(´･ω･\`)
 
-***
+<br>
 
 ## 種類
 
@@ -25,6 +25,7 @@ var text = serializer.serialize(component);
 // -> §6伝説のコッペパン
 ```
 
+<br>
 
 ### LegacyComponentSerializer
 
@@ -52,6 +53,7 @@ var text = omega.serialize(component);
 
 ~~useTerriblyStupidHexFormatを見てみると怒りのちゃぶ台返しがあります。~~
 
+<br>
 
 ### GsonComponentSerializer
 
@@ -78,6 +80,7 @@ var text = legacy.serialize(component);
 
 なのでホバーテキストなどが出来ないらしいです。
 
+<br>
 
 ### MiniMessage
 
@@ -101,6 +104,7 @@ var component = gson.deserialize("<gold>伝説のコッペパン <selector:@s>�
 sender.sendMessage(component); // -> (橙色)伝説のコッペパン coppele入り
 ```
 
+<br>
 
 ## 使い道
 
@@ -131,6 +135,7 @@ item.editMeta(meta -> {
 });
 ```
 
+<br>
 
 ## 参考
 
