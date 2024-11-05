@@ -13,6 +13,8 @@ ForgeなどでMOD開発をすると分かりやすいですが、Minecraftはバ
 > 名前の由来は、パッケージ名`net.minecraft.server`を略したものです。\
 > 最近では`server`ディレクトリ以外にもクラスを分けるようになったので最早NMSではなかったりします。
 
+<br>
+
 ## パケット操作が目的であればProtocolLibがよき
 パケット操作をしたい場合は`ProtocolLib`がおすすめです。
 
@@ -20,6 +22,7 @@ ForgeなどでMOD開発をすると分かりやすいですが、Minecraftはバ
 
 何より、NMSに触れるのを回避できます(\`･ω･´)
 
+<br>
 
 ## 使えるようにするまで
 PaperMCの`paperweight`をgradleに追加することでNMSが利用できるようになります。
@@ -57,6 +60,7 @@ Kotlinを追加した後に`build`タスクを実行しても、`build/libs`に�
 
 どうにかする方法を募集中です(´･ω･\`)
 
+<br>
 
 ## 参考
 [paperweight-userdev | PaperMC Docs](https://docs.papermc.io/paper/dev/userdev)
