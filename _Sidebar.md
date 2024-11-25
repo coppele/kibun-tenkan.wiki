@@ -7,7 +7,6 @@
   - [BrigadierでTab補完をオシャレに](https://github.com/coppele/kibun-tenkan/wiki/Brigadier@1.20.4)
 
 ## いい感じのサイトです
-- [Regex101(正規表現)](https://regex101.com/)
 - [Spigot Event List](https://spigot-event-list.s7a.dev/)
 - [Mojang Mapping](https://mappings.dev/)
 - [Paper](https://docs.papermc.io/paper/1.20)
@@ -15,6 +14,7 @@
   - [i18n(翻訳)](https://docs.papermc.io/paper/1.20/dev/component-api/i18n)
 - [Kyori Adventure](https://docs.advntr.dev/)
   - [MiniMessage](https://docs.advntr.dev/minimessage/format.html)
+- [Regex101(正規表現)](https://regex101.com/)
 - [Protocol](https://wiki.vg/Protocol)
 - [Magic Wiki](https://github.com/tororo1066/Magic-Wiki/wiki)
 - [リソースパックの作り方](https://man10.red/wiki/?id=texture)
