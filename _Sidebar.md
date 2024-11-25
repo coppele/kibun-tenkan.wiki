@@ -7,11 +7,12 @@
   - [BrigadierでTab補完をオシャレに](https://github.com/coppele/kibun-tenkan/wiki/Brigadier@1.20.4)
 
 ## いい感じのサイトです
+- [Regex101(正規表現)](https://regex101.com/)
 - [Spigot Event List](https://spigot-event-list.s7a.dev/)
 - [Mojang Mapping](https://mappings.dev/)
 - [Paper](https://docs.papermc.io/paper/1.20)
   - [PDC(NBT)](https://docs.papermc.io/paper/1.20/dev/pdc)
-  - [翻訳(i18n)](https://docs.papermc.io/paper/1.20/dev/component-api/i18n)
+  - [i18n(翻訳)](https://docs.papermc.io/paper/1.20/dev/component-api/i18n)
 - [Kyori Adventure](https://docs.advntr.dev/)
   - [MiniMessage](https://docs.advntr.dev/minimessage/format.html)
 - [Protocol](https://wiki.vg/Protocol)
