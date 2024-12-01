@@ -8,7 +8,7 @@
 
 ## いい感じのサイトです
 - [Spigot Event List](https://spigot-event-list.s7a.dev/)\
-  (イベントが全部わかります)
+  (イベント一覧です)
 - [mappings](https://mappings.dev/)\
   (難読化する前と後がわかります)
 - [Paper](https://docs.papermc.io/paper/1.20)
