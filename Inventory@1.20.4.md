@@ -58,7 +58,7 @@ Spigotフォーラムに[こんな質問](https://www.spigotmc.org/threads/why-s
         return cache.computeIfAbsent(player.getUniqueId(), also -> new MyClass());
     }
 
-    // 短い！
+    // getを使わないし短い！
     @EventHandler
     public void onClick(InventoryClickEvent event) {
         if (event.getView().getHolder() instanceof MyClass my) {
