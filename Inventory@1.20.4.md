@@ -1,4 +1,4 @@
-# Inventoryに詳しくなる
+# Inventoryに詳しくなる@1.20.4
 
 ## InventoryHolderは使ってもよさそう
 他のInventoryと競合しないためにも、自分が作成したInventoryでのみ操作したいことはよくあると思うのですが、\
