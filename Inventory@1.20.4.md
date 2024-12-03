@@ -39,7 +39,7 @@ Spigotフォーラムに[こんな質問](https://www.spigotmc.org/threads/why-s
 
 > **Q.InventoryHolderは使うべき？**\
 > A.だめ、これはAPIの設計が間違っていて、**本来はScoreboardみたいに作成したInventoryは自分で管理するのが正解**なんだ。\
-> 変な不具合もあるし、できれば使わないのが一番かな。
+> Paperで直ってる不具合がSpigotでは残ってるし、できれば使わないのが一番かな。
 
 > **Q.間違っているならどうして直さないの？**\
 > A.本当は消したいんだけど、API側もPlugin側も影響が大きすぎるから、もう遅かったんだ。
