@@ -47,7 +47,7 @@ Spigotフォーラムに[こんな質問](https://www.spigotmc.org/threads/why-s
 > **Q.どうして実装したの？**\
 > A.Bukkitで既にそんな感じの仕様だったんだよね。詰んでるね。XD
 
-つまるところ、本当はInventoryHolderを持たずにInventoryだけを自分で持っておき、`InventoryClickEvent#getInventory`と比較して処理を行うのが正解みたいです。
+つまるところ、本当はInventoryHolderを継承せずにInventoryを自分で持っておき、`InventoryClickEvent#getInventory`と比較して処理を行うのが正解みたいです。
 
 ただ、プレイヤー用自作クラスがあると、InventoryHolderを使った方が処理が短くなって楽なんですよね…(  ˘-ω-˘)ｳｰﾝ
 
