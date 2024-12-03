@@ -6,7 +6,7 @@ ComponentSerializerはStringを装飾コード(`§`)付き文字列やRaw Json�
 
 > [!WARNING]
 > 
-> `Component`はそれぞれのComponentSerializerで共通化するためStringのラッパー的なあれだと思えば良きです(´･ω･\`)
+> `Component`はそれぞれのComponentSerializerで共通化するための、Stringのラッパー的なあれだと思えば良きです(´･ω･\`)
 
 <br>
 
