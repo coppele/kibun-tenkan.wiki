@@ -53,6 +53,7 @@ PaperMCの`paperweight`をgradleに追加することでNMSが利用できるよ
 > [!NOTE]
 > `ShadowJar`が導入されている場合、`reobfJar`を実行したときに内部で勝手に実行されるらしいです。
 
+<br>
 
 ## Kotlinと相性がわるそう
 Kotlinを追加した後に`build`タスクを実行しても、`build/libs`には
