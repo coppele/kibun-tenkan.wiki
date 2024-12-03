@@ -41,11 +41,11 @@ Spigotフォーラムに[こんな質問](https://www.spigotmc.org/threads/why-s
 > A.だめ、これはAPIの設計が間違っていて、**本来はScoreboardみたいに作成したInventoryは自分で管理するのが正解**なんだ。\
 > Paperで直ってる不具合がSpigotでは残ってるし、できれば使わないのが一番かな。
 
-> **Q.間違っているならどうして直さないの？**\
-> A.本当は消したいんだけど、API側もPlugin側も影響が大きすぎるから、もう遅かったんだ。
+> **Q.間違っているならどうして無くさないの？**\
+> A.本当はInventoryHolderを消したいんだけど、API側もPlugin側も影響が大きすぎるから、もう遅かったんだ。
 
-> **Q.どうして実装したの？**\
-> A.Bukkitで既にそんな感じの仕様だったんだよね。詰んでるね。XD
+> **Q.間違っているならどうして実装したの？**\
+> A.Bukkitの時代から既にそんな感じの仕様だったんだよね。詰んでるね。XD
 
 つまるところ、本当はInventoryHolderを継承せずにInventoryを自分で持っておき、`InventoryClickEvent#getInventory`と比較して処理を行うのが正解みたいです。
 
