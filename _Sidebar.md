@@ -18,8 +18,6 @@
   - [MiniMessage](https://docs.advntr.dev/minimessage/format.html)
 - [regex101](https://regex101.com/)\
   (正規表現を書く時に使っています)
-- [desmos](https://www.desmos.com/calculator)\
-  (数式を考える時に使っています)
 - [Kotlin Playground](https://play.kotlinlang.org/)
 - [JSON Schema](https://json-schema.org/)
 - [Protocol](https://wiki.vg/Protocol)
