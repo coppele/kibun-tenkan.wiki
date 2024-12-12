@@ -21,6 +21,7 @@
 - [desmos](https://www.desmos.com/calculator)\
   (数式を考える時に使っています)
 - [Kotlin Playground](https://play.kotlinlang.org/)
+- [JSON Schema](https://json-schema.org/)
 - [Protocol](https://wiki.vg/Protocol)
 - [Magic Wiki](https://github.com/tororo1066/Magic-Wiki/wiki)\
   (とろろさんのやつです)
