@@ -50,5 +50,6 @@ Spigotフォーラムに[こんな質問](https://www.spigotmc.org/threads/why-s
 
 ただ、プレイヤー用自作クラスがあると、InventoryHolderを使った方が処理が短くなって楽なんですよね…(  ˘-ω-˘)ｳｰﾝ
 
-ちなみにPaperでは不具合がないこともあって激推しされています。
-[Custom InventoryHolder | PaperMC Docs]: https://docs.papermc.io/paper/dev/custom-inventory-holder
+> [!NOTE]
+> ちなみに、PaperMCでは不具合がないこともあって激推しです。\
+> [Custom InventoryHolder | PaperMC Docs](https://docs.papermc.io/paper/dev/custom-inventory-holder)
