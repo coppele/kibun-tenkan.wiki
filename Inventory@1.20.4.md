@@ -34,8 +34,7 @@ public class MyHolder implements InventoryHolder {
 
 ### Spigotで使う時はご用心
 
-Spigotフォーラムに[こんな質問](https://www.spigotmc.org/threads/why-shouldnt-i-use-inventoryholders.481294/)があります。\
-要約すると、
+Spigotフォーラムに[こんな質問](https://www.spigotmc.org/threads/why-shouldnt-i-use-inventoryholders.481294/)があります。
 
 > **Q.InventoryHolderは使うべき？**\
 > A.だめ、これはAPIの設計が間違っていて、**本来はScoreboardみたいに作成したInventoryは自分で管理するのが正解**なんだ。\
@@ -47,33 +46,9 @@ Spigotフォーラムに[こんな質問](https://www.spigotmc.org/threads/why-s
 > **Q.間違っているならどうして実装したの？**\
 > A.Bukkitの時代から既にそんな感じの仕様だったんだよね。詰んでるね。XD
 
-つまるところ、本当はInventoryHolderを継承せずにInventoryを自分で持っておき、`InventoryClickEvent#getInventory`と比較して処理を行うのが正解みたいです。
+つまるところ、本当はInventoryHolderを継承せずにInventoryを自分で持ち、`InventoryClickEvent#getInventory`と比較して処理を行うのが正解みたいです。
 
 ただ、プレイヤー用自作クラスがあると、InventoryHolderを使った方が処理が短くなって楽なんですよね…(  ˘-ω-˘)ｳｰﾝ
 
-```java
-    // こんなのがあったとして…
-    private final HashMap<UUID, MyClass> cache = new HashMap<>();
-    public MyClass get(Player player) {
-        return cache.computeIfAbsent(player.getUniqueId(), also -> new MyClass());
-    }
-
-    // getを使わないし短い！
-    @EventHandler
-    public void onClick(InventoryClickEvent event) {
-        if (event.getView().getHolder() instanceof MyClass my) {
-             var field = my.field;
-             // ...
-        }
-    }
-
-    // 1行増える！
-    @EventHandler
-    public void onClick(InventoryClickEvent event) {
-        var my = get(event.getPlayer());　// このあたりがちょっともったいない…
-        if (event.getInventory() == my.inventory) {
-             var field = my.field;
-             // ...
-        }
-    }
-```
+ちなみにPaperでは不具合がないこともあって激推しされています。
+[Custom InventoryHolder | PaperMC Docs]: https://docs.papermc.io/paper/dev/custom-inventory-holder
