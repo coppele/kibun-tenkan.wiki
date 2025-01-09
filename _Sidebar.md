@@ -20,6 +20,6 @@
   (正規表現を書く時に使っています)
 - [Kotlin Playground](https://play.kotlinlang.org/)
 - [JSON Schema](https://json-schema.org/)
-- [Protocol](https://wiki.vg/Protocol)
+- [Protocol](https://minecraft.wiki/w/Minecraft_Wiki:Projects/wiki.vg_merge/Protocol)
 - [Magic Wiki](https://github.com/tororo1066/Magic-Wiki/wiki)\
   (とろろさんのやつです)
