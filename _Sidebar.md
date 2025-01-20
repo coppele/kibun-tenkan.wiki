@@ -12,14 +12,11 @@
 - [mappings](https://mappings.dev/)\
   (難読化する前と後がわかります)
 - [Paper](https://docs.papermc.io/paper/1.20)
-  - [PDC(NBT)](https://docs.papermc.io/paper/1.20/dev/pdc)
-  - [i18n(翻訳)](https://docs.papermc.io/paper/1.20/dev/component-api/i18n)
 - [Kyori Adventure](https://docs.advntr.dev/)
-  - [MiniMessage](https://docs.advntr.dev/minimessage/format.html)
-- [regex101](https://regex101.com/)\
-  (正規表現を書く時に使っています)
+- [regex101)](https://regex101.com/)\
+  (正規表現を書くときに便利なサイトです)
 - [Kotlin Playground](https://play.kotlinlang.org/)
 - [JSON Schema](https://json-schema.org/)
 - [Protocol](https://minecraft.wiki/w/Minecraft_Wiki:Projects/wiki.vg_merge/Protocol)
 - [Magic Wiki](https://github.com/tororo1066/Magic-Wiki/wiki)\
-  (とろろさんのやつです)
+  (とろろさんのあれです)
