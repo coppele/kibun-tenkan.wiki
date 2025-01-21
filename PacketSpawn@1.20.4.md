@@ -24,7 +24,7 @@ UUIDなど必須なものを`SPAWN_ENTITY`に、額縁のRotationなど任意な
 > [!WARNING]
 > (2025/1/21) [こちらの記事](https://tkte.ch/articles/2024/11/11/sunsetting.html)にもある通り、wiki.vgは閉鎖され、記事はMinecraft Wikiへ移行する予定らしいです。
 >
-> 上記リンクも一時的なURLみたいですので、移行プロジェクトが完了し次第リンク切れになる可能性があります(´･ω･\`)
+> 上記リンクもMinecraft Wikiのほうに差し替えてはいますが、移行プロジェクトが完了し次第リンク切れになる可能性があります(´･ω･\`)
 
 ```Main.java
 public PacketContainer createSpawnPacket(int entityID, Location location) {
