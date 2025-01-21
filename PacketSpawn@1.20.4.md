@@ -6,16 +6,25 @@ UUIDなど必須なものを`SPAWN_ENTITY`に、額縁のRotationなど任意な
 
 削除する場合は`ENTITY_DESTROY`が使えます。
 
-> [!NOTE]
+> [!TIP]
 > 
 > Metadataで送れるデータについてはこちらに纏まっています。\
-> [Entity metadata - wiki.vg](https://wiki.vg/Entity_metadata#Entity_Metadata_Format)
+> https://minecraft.wiki/w/Minecraft_Wiki:Projects/wiki.vg_merge/Entity_metadata
 > 
-> `SPAWN_ENTITY`と`ENTITY_METADATA`についても同サイトに纏まってます。\
-> [Protocol - wiki.vg](https://wiki.vg/Protocol#Spawn_Entity) (`SPAWN_ENTITY`)\
-> [Protocol - wiki.vg](https://wiki.vg/Protocol#Set_Entity_Metadata) (`ENTITY_METADATA`)
+> `SPAWN_ENTITY`と`ENTITY_METADATA`についても同サイトに纏まってます。
+> 
+> `SPAWN_ENTITY`\
+> https://minecraft.wiki/w/Minecraft_Wiki:Projects/wiki.vg_merge/Protocol#Spawn_Entity
+>
+> `ENTITY_METADATA`\
+> https://minecraft.wiki/w/Minecraft_Wiki:Projects/wiki.vg_merge/Protocol#Set_Entity_Metadata
 > 
 > `ENTITY_DESTROY`に関する内容は無かったので、おそらくはProtocolLib専用のものかと思われます(´･ω･\`)
+
+> [!WARNING]
+> (2025/1/21) [こちらの記事](https://tkte.ch/articles/2024/11/11/sunsetting.html)にもある通り、wiki.vgは閉鎖され、記事はMinecraft Wikiへ移行する予定らしいです。
+>
+> 上記リンクも一時的なURLみたいですので、移行プロジェクトが完了し次第リンク切れになる可能性があります(´･ω･\`)
 
 ```Main.java
 public PacketContainer createSpawnPacket(int entityID, Location location) {
