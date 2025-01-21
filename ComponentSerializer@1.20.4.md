@@ -31,7 +31,7 @@ var text = serializer.serialize(component);
 
 `LegacyComponentSerializer.legacy(char)`で任意の文字も使えます。
 
-`LegacyComponentSerializer.builder().hexColors().build()`を用いることで、`#ffffff`などでHEXを使うこともできるらしいです。
+`LegacyComponentSerializer.builder().hexColors().build()`を用いることで、HEXを使うこともできるらしいです(`#ffffff`のような…)。
 
 > [!NOTE]
 > 
@@ -42,22 +42,19 @@ var text = serializer.serialize(component);
 var section = LegacyComponentSerializer.legacySection();
 var component = section.deserialize("§6伝説のコッペパン §cいちごジャム入り");
 // -> Component.text("伝説のコッペパン", NamedTextColor.GOLD).append(Component.text("いちごジャム入り", NamedTextColor.RED))
-
 //                                          ,^.^、
 var omega = LegacyComponentSerializer.legacy('ω');
 var text = omega.serialize(component);
 // -> ω6伝説のコッペパン ωcいちごジャム入り
 ```
 
-~~useTerriblyStupidHexFormatを見てみると怒りのちゃぶ台返しがあります。~~
+~~useTerriblyStupidHexFormatのコメントを見てみると怒りのちゃぶ台返しがあります。~~
 
 <br>
 
 ### GsonComponentSerializer
 
-`Gson`を使ってStringをComponentにします。
-
-`Gson`とは、Googleが公開している有名なJsonのパーサーです。
+Googleが提供しているJsonパーサー、`Gson`を使ってStringをComponentにします。
 
 > [!NOTE]
 > 
@@ -74,20 +71,18 @@ var text = legacy.serialize(component);
 // -> §6伝説のコッペパン §lごぼう入り
 ```
 
-`JsonComponentSerializer.json()`という同類のものもありますが、これは1.16以前の古いものみたいです。
-
-なのでホバーテキストなどが出来ないらしいです。
+> [!TIP]
+> `GsonComponentSerializer`は`JsonComponentSerializer`を継承してGsonに対応しただけのものです。
+>
+> Jsonの文字列をシリアライズする場合はどちらからでも使用できます。
 
 <br>
 
 ### MiniMessage
 
-`MiniMessage`を使ってStringをComponentにします。
+Kyori Adventureが提供しているPaperMC激推しのパーサー、`MiniMessage`を使ってStringをComponentにします。
 
-`MiniMessage`とは、KyoriAdventureが提供しているPaperMC激推しのパーサーです。
-
-> [!NOTE]
->
+> [!TIP]
 > MiniMessageについてはこちらに書かれています\
 > [Format - Adventure Documentation (v4.17.0)](https://docs.advntr.dev/minimessage/format.html)
 > 
@@ -127,9 +122,6 @@ item.editMeta(meta -> {
 
     // loreはめんどくさいことになっているので、Streamで頑張るしかないです。
     meta.lore(Stream.of("<gray>消費期限は6年前", "<gray>賞味期限は10年前").map(MiniMessage.miniMessage()::deserialize).toList());
-
-    // kotlinならsequenceです
-    // meta.lore(sequenceOf("<gray>消費期限は6年前", "<gray>賞味期限は10年前").map(MiniMessage.miniMessage()::deserialize).toList())
 });
 ```
 
