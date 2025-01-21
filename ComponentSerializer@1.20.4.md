@@ -3,7 +3,7 @@
 ComponentSerializerはStringを装飾コード(`§`)付き文字列やRaw Jsonとして読み取りComponentにしたり、\
 逆にComponentをいい感じにStringにしたりします(´･ω･\`)b
 
-> [!WARNING]
+> [!NOTE]
 > 
 > `Component`はそれぞれのComponentSerializerで共通化するためのStringのラッパー的なあれだと思えば良きです(´･ω･\`)
 
