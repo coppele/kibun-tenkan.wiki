@@ -6,7 +6,7 @@
 
 同じ機能を持つものとして`CommandExecuter`(`PluginCommand`)や`Command`を継承して実装することが多いと思いますが、内部的にはどちらもBrigadierで動かしています。
 
-とはいえ、開発中ではありますがPaperではBrigadierを扱うライブラリが提供されています。
+とはいえ、開発中ではありますがPaperではBrigadierを扱うAPIが提供されています。
 
 なのでいい感じに使ってみたいと思います。
 
