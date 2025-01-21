@@ -11,12 +11,11 @@
   (イベント一覧です)
 - [mappings](https://mappings.dev/)\
   (難読化する前と後がわかります)
-- [Paper](https://docs.papermc.io/paper/1.20)
+- [PaperMC](https://docs.papermc.io/paper/1.20)
 - [Kyori Adventure](https://docs.advntr.dev/)
-- [regex101)](https://regex101.com/)\
+- [regex101](https://regex101.com/)\
   (正規表現を書くときに便利なサイトです)
 - [Kotlin Playground](https://play.kotlinlang.org/)
 - [JSON Schema](https://json-schema.org/)
 - [Protocol](https://minecraft.wiki/w/Minecraft_Wiki:Projects/wiki.vg_merge/Protocol)
-- [Magic Wiki](https://github.com/tororo1066/Magic-Wiki/wiki)\
-  (とろろさんのあれです)
+- [とろろさんのMagic Wiki](https://github.com/tororo1066/Magic-Wiki/wiki)
