@@ -4,9 +4,7 @@
 
 これはMinecraft内でコマンドの実行、Tab補完をするために使うものです。
 
-`CommandMap`や`CommandExecuter`(`PluginCommand`)がありますが、これはBrigadierよりも昔にBukkitによって作られたものなので、今はもう内部では全部Brigadierで動いているみたいです。
-
-具体的なメリットはTab補完に色が使えるだけなので、正直単純な開発であれば使わなくてもいいと思います(´･ω･\`)
+同じ機能を持つものとして`CommandExecuter`(`PluginCommand`)や`Command`を継承して実装することが多いと思いますが、内部的にはどちらもBrigadierで動かしています。
 
 とはいえ、開発中ではありますがPaperではBrigadierを扱うライブラリが提供されています。
 
@@ -20,7 +18,7 @@
 ## 使うには
 まず依存関係に`paper-mojangapi`を追加します。
 
-`com.mojang.brigadier`は`paper-mojangapi`の方に一緒に入ってますので、依存関係に無くても動きます。
+`com.mojang.brigadier`は`paper-mojangapi`の方に一緒に入ってますので、依存関係に無くても使えます。
 
 ```diff
   dependencies {
@@ -29,7 +27,7 @@
   }
 ```
 
-次に、CommandNodeをあーだこーだして作成(方法は後述します)し、`CommandRegisterEvent`で追加します。
+次に、CommandNodeをあーだこーだして作成し(方法は後述します)、`CommandRegisterEvent`で追加します。
 
 ```java
     @EventHandler
@@ -45,7 +43,7 @@
 ### あーだこーだを教えて
 APIとして公開されるだけあって割と複雑です。
 
-基本的に、メソッドチェーンで繋げながら作っていきます(`Stream`みたいな感じです)。
+基本的に、メソッドチェーンで繋げながら作っていきます(感覚的には`Stream`のような感じです)。
 
 ```java
     @Override // こんなことがしたい場合は
@@ -86,5 +84,3 @@ Stringだけだと`onCommand`の方が短いですが、より沢山引数を取
 Consoleでの話ですが、Tab補完は正常なのに実行しても`Unknown command. Type "/help" for help.`と返ってきてしまいます。
 
 おそらくConsoleから実行した場合はCommandMapを直接dispatchしている可能性が高めです。
-
-なぜかはよくわからないので調べているところです…
