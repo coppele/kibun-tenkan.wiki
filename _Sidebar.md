@@ -13,11 +13,13 @@
   (イベント一覧です)
 - [mappings](https://mappings.dev/)\
   (難読化する前と後がわかります)
-- [PaperMC](https://docs.papermc.io/paper/1.20)
-- [Kyori Adventure](https://docs.advntr.dev/)
+- [Paper Documentation](https://docs.papermc.io/paper/)
+- [Adventure Documentation](https://docs.advntr.dev/)
 - [Kotlin Playground](https://play.kotlinlang.org/)
-- [JSON Schema](https://json-schema.org/)
-- [Protocol](https://minecraft.wiki/w/Minecraft_Wiki:Projects/wiki.vg_merge/Protocol)
-- [InventivetalentDev/minecraft-assets at 1.21.8](https://github.com/InventivetalentDev/minecraft-assets/tree/1.21.8)
+- [JSON Schema 2020-12](https://www.learnjsonschema.com/2020-12/)
+- [wiki.vg (Minecraft Wiki)](https://minecraft.wiki/w/Minecraft_Wiki:Projects/wiki.vg_merge/)\
+  (統合中の元wiki.vgです。Packetなどが詳しく書いてあります)
+- [minecraft-assets@1.21.8](https://github.com/InventivetalentDev/minecraft-assets/tree/1.21.8)\
+  (リソースパックを解凍せずに済みます)
 - [とろろさんのMagic Wiki](https://github.com/tororo1066/Magic-Wiki/wiki)
 
