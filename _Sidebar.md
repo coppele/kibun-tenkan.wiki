@@ -20,6 +20,6 @@
 - [wiki.vg (Minecraft Wiki)](https://minecraft.wiki/w/Minecraft_Wiki:Projects/wiki.vg_merge/)\
   (統合中の元wiki.vgです。Packetなどが詳しく書いてあります)
 - [minecraft-assets@1.21.8](https://github.com/InventivetalentDev/minecraft-assets/tree/1.21.8)\
-  (リソースパックを解凍せずに済みます)
+  (バニラのリソースパックを気軽に見れます)
 - [とろろさんのMagic Wiki](https://github.com/tororo1066/Magic-Wiki/wiki)
 
