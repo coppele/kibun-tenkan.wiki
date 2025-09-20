@@ -15,9 +15,9 @@
   (難読化する前と後がわかります)
 - [PaperMC](https://docs.papermc.io/paper/1.20)
 - [Kyori Adventure](https://docs.advntr.dev/)
-- [regex101](https://regex101.com/)\
-  (正規表現を書くときに便利なサイトです)
 - [Kotlin Playground](https://play.kotlinlang.org/)
 - [JSON Schema](https://json-schema.org/)
 - [Protocol](https://minecraft.wiki/w/Minecraft_Wiki:Projects/wiki.vg_merge/Protocol)
+- [InventivetalentDev/minecraft-assets at 1.21.8](https://github.com/InventivetalentDev/minecraft-assets/tree/1.21.8)
 - [とろろさんのMagic Wiki](https://github.com/tororo1066/Magic-Wiki/wiki)
+
