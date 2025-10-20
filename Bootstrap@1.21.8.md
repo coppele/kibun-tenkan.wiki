@@ -18,7 +18,7 @@ Brigadierやデータパックのあれこれなどが変更できるみたい�
 ```java
 @NullMarked // 全部の値をNotNullとして扱います
 @SuppressWarnings("UnstableApiUsage") // @ApiStatus.Experimentalがついたメソッドを抑制します
-public class B implements PluginBootstrap {
+public class MyBootstrap implements PluginBootstrap {
     @Override
     public void bootstrap(BootstrapContext context) {
         // ここに書く！
@@ -29,29 +29,29 @@ public class B implements PluginBootstrap {
 > [!NOTE]
 > ちなみに、`PluginBootstrap`には`createPlugin`というメソッドもあります。
 >
-> これは自作プラグイン(JavaPlugin)を宣言できたり、引数を取ってBootstrapから値を渡せたりするだけのメソッドです。
+> これは自作プラグイン(JavaPlugin)を宣言できたり、引数を取ってPluginBootstrapから値を渡せたりするだけのメソッドです。
 >
 > 元から実装されているので、継承しなくても動きます。
 >
 > 参考：[Paper plugins | PaperMC Docs](https://docs.papermc.io/paper/dev/getting-started/paper-plugins/#bootstrapper)
 
-次に、自作したBootstrapを読み込んでもらうために、`plugin.yml`を編集します。
+次に、自作したMyBootstrapを読み込んでもらうために、`plugin.yml`を編集します。
 
 ```diff
   name: TestPlugin
   version: '6.1.1'
-  main: io.papermc.testplugin.TestPlugin
+  main: com.github.me.myplugin.MyPlugin
   api-version: '1.21.8'
-+ bootstrapper: パッケージ.クラス でmain項目と同じように記述する
++ bootstrapper: com.github.me.myplugin.MyBootstrap # main項目と同じように記述する
 ```
 
-これでJavaPluginよりも先にBootstrapが起動するようになりました(∩´∀｀)∩
+これでMyPluginよりも先にMyBootstrapが起動するようになりました(∩´∀｀)∩
 
 <br>
 
 ## LifecycleManagerを使う
 
-今の所、Bootstrapでできることはこれだけですが、割と複雑です。
+今の所、PluginBootstrapでできることはこれだけですが、割と複雑です。
 
 基本的には`LifecycleManager#registerEventHandler`でイベントを登録していく感じになります。
 
@@ -99,6 +99,9 @@ public class Bootstrap implements PluginBootstrap {
 > `entryAdd`の場合、`filter`で変更する対象を絞ることができますが、登録の仕方が少し違う点に注意してください。
 >
 > 参考：[Registries | PaperMC Docs](https://docs.papermc.io/paper/dev/registries/)
+
+> [!TIP]
+> `LifecycleEvents.COMMANDS`のみJavaPluginからでも登録することができます。
 
 <br>
 
