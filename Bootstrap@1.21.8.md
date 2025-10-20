@@ -29,7 +29,7 @@ public class MyBootstrap implements PluginBootstrap {
 > [!NOTE]
 > ちなみに、`PluginBootstrap`には`createPlugin`というメソッドもあります。
 >
-> これは自作プラグイン(JavaPlugin)を宣言できたり、引数を取ってPluginBootstrapから値を渡せたりするだけのメソッドです。
+> これは自作プラグイン(JavaPlugin)を宣言できたり、引数を取ってBootstrapから値を渡せたりするだけのメソッドです。
 >
 > 元から実装されているので、継承しなくても動きます。
 >
@@ -51,7 +51,7 @@ public class MyBootstrap implements PluginBootstrap {
 
 ## LifecycleManagerを使う
 
-今の所、PluginBootstrapでできることはこれだけですが、割と複雑です。
+今の所、Bootstrapでできることはこれだけですが、割と複雑です。
 
 基本的には`LifecycleManager#registerEventHandler`でイベントを登録していく感じになります。
 
@@ -96,7 +96,7 @@ public class Bootstrap implements PluginBootstrap {
 >
 > 新しく登録する`compose`と、既に登録されているものを全て変更する`entryAdd`、といった感じで分けられています。
 >
-> `entryAdd`の場合、`filter`で変更する対象を絞ることができますが、登録の仕方が少し違う点に注意してください。
+> `entryAdd`の場合、`filter`で変更する対象を絞ることができますが、登録の仕方が少しだけ変わる点に注意してください。
 >
 > 参考：[Registries | PaperMC Docs](https://docs.papermc.io/paper/dev/registries/)
 
