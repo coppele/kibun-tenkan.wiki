@@ -5,7 +5,7 @@ paperweightこと文鎮くんは、著作権の問題を柔軟に回避しなが
 > [!NOTE]
 > `2.0.0-beta.19`はGradleが`v9.1.0`以上でなければ動作しませんので、GradleとIntelliJ IDEAの更新をお忘れなく！
 >
-> Gradleは`gradle wrapper --gradle-version "9.1.0"`で変えることができます。
+> `gradle wrapper --gradle-version "9.1.0"`でGradleのバージョンを変えることができます。
 
 ```diff
 plugins {
