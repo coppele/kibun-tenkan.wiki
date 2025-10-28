@@ -13,8 +13,10 @@
 > [!WARNING]
 > 開発中の機能ですので、バージョンを変えると余裕で仕様が変わりますし、APIの意図とは異なる使い方をしている可能性が高いです(´･ω･\`)
 >
+
+> [!CAUTION]
 > (追記)
-> [こちら](https://github.com/coppele/kibun-tenkan/wiki/Bootstrap@1.21.8#lifecyclemanagerを使う
+> [こちら](https://github.com/coppele/kibun-tenkan/wiki/Bootstrap@1.21.8#lifecyclemanagerを使う)
 > でも軽く触れていますが、仕様が結構変わってます。
 >
 > なので、この記事を覚えても1.20.xあたりのバージョンでしか役に立てないと思います(´･ω･`)
