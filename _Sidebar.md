@@ -1,5 +1,6 @@
 ## 書いたものです
 - **1.21.8**
+  - [VersionCatalogsでバージョン管理をする](https://github.com/coppele/kibun-tenkan/wiki/VersionCatalogs@1.21.8)
   - [突如現れた謎の存在Bootstrapの正体を探るべく、我々はアマゾンの奥地へと向かった——](https://github.com/coppele/kibun-tenkan/wiki/Bootstrap@1.21.8)
 - **1.20.4**
   - [ComponentSerializer四天王を覚える](https://github.com/coppele/kibun-tenkan/wiki/ComponentSerializer@1.20.4)
