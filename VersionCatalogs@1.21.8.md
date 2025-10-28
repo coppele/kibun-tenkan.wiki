@@ -1,4 +1,4 @@
-# VersionCatalogsでバージョン管理をする
+# VersionCatalogsでbuild.gradleからライブラリを引き剥がす
 
 バージョンの管理はプロジェクトの開発が長引けば長引くほどめんどくさくなります。
 
