@@ -15,9 +15,9 @@
 - [mappings](https://mappings.dev/)\
   (難読化する前と後がわかります)
 - [Paper Documentation](https://docs.papermc.io/paper/)
-- [Adventure Documentation](https://docs.advntr.dev/)
+- [Kyori Adventure Documentation](https://docs.papermc.io/adventure/)\
+  (ComponentやMiniMessageが詳しく書いてあります)
 - [Kotlin Playground](https://play.kotlinlang.org/)
-- [JSON Schema 2020-12](https://www.learnjsonschema.com/2020-12/)
 - [wiki.vg (Minecraft Wiki)](https://minecraft.wiki/w/Minecraft_Wiki:Projects/wiki.vg_merge/)\
   (統合中の元wiki.vgです。Packetなどが詳しく書いてあります)
 - [minecraft-assets@1.21.8](https://github.com/InventivetalentDev/minecraft-assets/tree/1.21.8)\
