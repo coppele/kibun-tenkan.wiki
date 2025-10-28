@@ -4,14 +4,20 @@
 
 これはMinecraft内でコマンドの実行、Tab補完をするために使うものです。
 
-同じ機能を持つものとして`CommandExecuter`(`PluginCommand`)や`Command`を継承して実装することが多いと思いますが、内部的にはどちらもBrigadierで動かしています。
+同じ機能を持つ`CommandExecuter`(`PluginCommand`)や`Command`がよく使われるイメージですが、内部的にはどちらもBrigadierで動かしています。
 
-そんなBrigadierですが、開発中ではあるもののPaperでBrigadierを扱う為のAPIが提供されています。
+そんなBrigadierですが、Paperでは扱う為のAPIが(開発中ですが)提供されています。
 
 なのでいい感じに使ってみたいと思います。
 
 > [!WARNING]
-> 開発中の機能ですので、バージョンを変えると余裕で仕様が変わりますし、APIの意図とは異なる使い方をしている可能性が高いです。
+> 開発中の機能ですので、バージョンを変えると余裕で仕様が変わりますし、APIの意図とは異なる使い方をしている可能性が高いです(´･ω･\`)
+>
+> (追記)
+> [こちら](https://github.com/coppele/kibun-tenkan/wiki/Bootstrap@1.21.8#lifecyclemanagerを使う
+> でも軽く触れていますが、仕様が結構変わってます。
+>
+> なので、この記事を覚えても1.20.xあたりのバージョンでしか役に立てないと思います(´･ω･`)
 
 <br>
 
