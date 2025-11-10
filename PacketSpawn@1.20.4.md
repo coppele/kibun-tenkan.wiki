@@ -1,6 +1,12 @@
 # ProtocolLibでパケットを使ってEntityを擬似召喚する
 
-エンティティを召喚するには、二回パケットを送る必要があります。
+特にひねりもなくTextDisplayをパケット送って特定のプレイヤーにだけ見えるようにしてみます。
+
+## 作ってみる
+
+まずはパケットを作るだけのメソッドを作ってみます。
+
+エンティティを召喚するには、二種類のパケットを送る必要があります。
 
 UUIDなど必須なものを`SPAWN_ENTITY`に、額縁のRotationなど任意なものを`ENTITY_METADATA`に入れて送ります。
 
@@ -43,8 +49,8 @@ public PacketContainer createUpdatePacket(int entityID, String name) {
 public PacketContainer createDeletePacket(int entityID) {
     var packet = ProtocolLibrary.getProtocolManager().createPacket(PacketType.Play.Server.ENTITY_DESTROY);
 
+    // おそらく削除する対象は複数体同時に指定できます。
     packet.getIntLists().modify(0, list -> {
-        // おそらく削除する対象は複数体同時に指定できます。
         list.add(entityID);
         return list;
     });
@@ -53,7 +59,7 @@ public PacketContainer createDeletePacket(int entityID) {
 }
 ```
 
-実際に召喚してみるコマンドを書いてみます。
+次に、実際に召喚するコマンドを書いてみます。
 
 ```java
 @Override
@@ -77,7 +83,7 @@ public boolean onCommand(CommandSender sender, Command command, String label, St
                 manager.sendServerPacket(player, createDeletePacket(id));
             }
         }
-        // めも: パケットは複数のプレイヤー同士で使い回しができます。
+        // めも: パケットは複数人いても使い回すことができます。
     }
     return true;
 }
