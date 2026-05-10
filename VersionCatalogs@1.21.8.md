@@ -42,7 +42,7 @@ dependencies {
 
 `plugins`は`libraries`のplugin版です。
 
-`bundles`は`libraries`をまとめて使うことができます。
+`bundles`は複数の`libraries`をまとめて使うことができます。(マルチプロジェクトのときなどに役立ちます)
 
 `gradle/libs.versions.toml`↓
 
@@ -56,7 +56,7 @@ kotlin = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 
 [libraries]
 paper-api = { group = "io.papermc.paper", name = "paper-api", version.ref = "minecraft" }
-paper-api = { group = "io.papermc.paper", name = "paper-mojangapi", version.ref = "minecraft" }
+paper-mojangapi = { group = "io.papermc.paper", name = "paper-mojangapi", version.ref = "minecraft" }
 
 [bundles]
 core = [
@@ -102,7 +102,7 @@ prefer = { prefer = "2.1.21" }         # version = 2.1.21       であればよ�
 reject = { reject = "[1.0, 1.20.4]" }  # 1.0 ≤ version < 1.20.4 はダメ！
 ```
 
-> [!NOTE]
+> [!TIP]
 > `nantoka = "version"`の時は`require`を指定した時と同じ挙動をします。
 
 <br>
