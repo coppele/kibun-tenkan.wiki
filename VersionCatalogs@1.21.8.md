@@ -56,7 +56,7 @@ kotlin = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 
 [libraries]
 paper-api = { group = "io.papermc.paper", name = "paper-api", version.ref = "minecraft" }
-paper-mojangapi = { group = "io.papermc.paper", name = "paper-mojangapi", version.ref = "minecraft" }
+paper-mojangapi = { module = "io.papermc.paper:paper-mojangapi", version.ref = "minecraft" } # 実はまとめて書くこともできます
 
 [bundles]
 core = [
