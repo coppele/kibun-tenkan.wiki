@@ -18,7 +18,22 @@ Mojang Serializationは
 
 ### 使ってみる
 
-使うにはrepositoriesに`https://libraries.minecraft.net`を、dependenciesに`com.mojang:datafixerupper:<バージョン>`を追加する必要があります。
+まずは依存を追加します。
+
+<details><summary>Gradle</summary>
+
+```gradle
+repositories {
+    maven {
+        url "https://libraries.minecraft.net"
+    }
+}
+
+dependencies {
+    implementation "com.mojang:datafixerupper:<バージョン>"
+}
+```
+</details>
 
 > [!TIP]
 現在の最新バージョンは
@@ -26,9 +41,9 @@ Mojang Serializationは
 です)
 
 > [!NOTE]
-paperweight-userdevを使用している場合DataFixerUpperは既に含まれています。
+paperweight-userdevを使用している場合は既にDataFixerUpperが含まれているので、上記の依存を書く必要はありません(∩´∀｀)∩
 
-ますは例を置いてみます。
+つぎに例を書いてみます。
 ```java
 public class Configuration {
 
@@ -73,9 +88,16 @@ Mojang Serialization の唯一の欠点として、DataFixerUpperではJsonへ�
 [SpongePowered/Configurate](https://github.com/SpongePowered/Configurate)
 の `configurate-extra-dfu4` を使うことで解決できます。
 
-dependeciesに
-`org.spongepowered:configurate-extra-dfu4:<バージョン>`
-を追加し、`Main`をちょっと変えます。
+いつものように依存を追加し、`Main`をちょっと変えます。
+
+<details><summary>Gradle</summary>
+
+```gradle
+dependencies {
+    implementation "org.spongepowered:configurate-extra-dfu4:<バージョン>"
+}
+```
+</details>
 
 > [!TIP]
 現在の最新バージョンは
@@ -92,8 +114,11 @@ public class Main extends JavaPlugin {
     public void onEnable() {
         loader = YamlConfigurationLoader.builder().path(getDataPath().resolve("config.yml")).build();
         this.configuration = Configuration.CODEC.parse(ConfigurateOps.INSTANCE, loader.createNode());
+        // koppe_pan: "もじれつ" が configuraiton.koppePan == "もじれつ" になる！
     }
 }
 ```
+
+これでJsonからYamlへの変更は完了です。
 
 `CODEC`はノータッチ！(∩´∀｀)∩
